@@ -1,0 +1,94 @@
+/* Reset dan base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: black;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #792a9b;
+    color: black;
+    background: linear-gradient(343deg, rgba(121, 42, 155, 1) 0%, rgba(104, 83, 237, 1) 100%);
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    opacity: 0.5;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2em;
+    color: black;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.contacts {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contacts a {
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.contacts a:hover {
+    color: #ddd;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+footer {
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
