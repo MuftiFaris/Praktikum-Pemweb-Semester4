@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mufti Faris Murtadho — Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== LOADING SCREEN ========== -->
+    <div id="loader">
+        <div class="loader-inner">
+            <div class="loader-bar"></div>
+            <span class="loader-text">Loading...</span>
+        </div>
+    </div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">MFM<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Proyek</a></li>
+                <li><a href="#galeri" class="nav-link">Galeri</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="nav-actions">
+                <!-- Toggle Dark/Light Mode -->
+                <button id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <!-- Hamburger for mobile -->
+                <button id="hamburger" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu">
+            <a href="#tentang" class="mobile-link">Tentang</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Proyek</a>
+            <a href="#galeri" class="mobile-link">Galeri</a>
+            <a href="#contact" class="mobile-link">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        <div class="hero-content reveal">
+            <p class="hero-badge"><i class="fas fa-circle status-dot"></i> Available for collaboration</p>
+            <h1 class="hero-title">
+                Mufti Faris<br>
+                <span class="hero-name-accent">Murtadho</span>
+            </h1>
+            <p class="hero-sub">Mahasiswa Informatika 2024 · Universitas Sebelas Maret</p>
+            <p class="hero-desc">
+                Tertarik pada teknologi, pengembangan perangkat lunak, dan inovasi digital.
+                Selalu bersemangat untuk belajar dan membangun sesuatu yang bermakna.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    Lihat Proyek <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/MuftiFaris" target="_blank" class="social-pill">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://linkedin.com/in/mufti-faris" target="_blank" class="social-pill">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- ========== TENTANG ========== -->
+        <section id="tentang">
+            <div class="section-label reveal">01 / Tentang Saya</div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <h2 class="section-title">Halo, saya <span class="accent">Mufti</span> 👋</h2>
+                    <p>
+                        Saya adalah mahasiswa <strong>Informatika 2024</strong> di
+                        <strong>Universitas Sebelas Maret</strong>, Fakultas Teknologi Informasi dan Sains Data.
+                        Passion saya ada di dunia teknologi — dari web development hingga eksplorasi konsep-konsep
+                        baru di bidang ilmu komputer.
+                    </p>
+                    <p>
+                        Saya percaya bahwa belajar adalah proses tanpa henti. Setiap proyek kecil adalah langkah
+                        menuju pemahaman yang lebih dalam.
+                    </p>
+                    <div class="about-tags">
+                        <span class="tag">Web Development</span>
+                        <span class="tag">Problem Solving</span>
+                        <span class="tag">Open Source</span>
+                        <span class="tag">UI/UX</span>
+                    </div>
+                </div>
+                <div class="about-stats reveal">
+                    <div class="stat-card">
+                        <span class="stat-num" data-target="2024">0</span>
+                        <span class="stat-label">Angkatan</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num" data-target="10">0</span>
+                        <span class="stat-label">Proyek</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num" data-target="5">0</span>
+                        <span class="stat-label">Teknologi</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num" data-target="3">0</span>
+                        <span class="stat-label">Sertifikasi</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS ========== -->
+        <section id="skills">
+            <div class="section-label reveal">02 / Skills</div>
+            <h2 class="section-title reveal">Teknologi yang <span class="accent">Saya Kuasai</span></h2>
+            <div class="skills-grid">
+
+                <!-- Skill cards -->
+                <div class="skill-card reveal" data-delay="0">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <div class="skill-info">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML5</span>
+                            <span class="skill-pct">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal" data-delay="50">
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <div class="skill-info">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS3</span>
+                            <span class="skill-pct">80%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal" data-delay="100">
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <div class="skill-info">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-pct">70%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal" data-delay="150">
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <div class="skill-info">
+                        <div class="skill-header">
+                            <span class="skill-name">Python</span>
+                            <span class="skill-pct">65%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal" data-delay="200">
+                    <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                    <div class="skill-info">
+                        <div class="skill-header">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-pct">75%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal" data-delay="250">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <div class="skill-info">
+                        <div class="skill-header">
+                            <span class="skill-name">SQL / Database</span>
+                            <span class="skill-pct">60%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS ========== -->
+        <section id="projects">
+            <div class="section-label reveal">03 / Proyek</div>
+            <h2 class="section-title reveal">Yang Sudah <span class="accent">Saya Buat</span></h2>
+            <div class="projects-grid">
+
+                <div class="project-card reveal" data-delay="0">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/220?random=10" alt="Project 1">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">jQuery</span>
+                        </div>
+                        <h3 class="project-title">Personal Portfolio</h3>
+                        <p class="project-desc">Website profil pribadi modern dengan fitur interaktif dan desain responsif.</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" data-delay="100">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/220?random=11" alt="Project 2">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="ptag">Python</span><span class="ptag">Data</span>
+                        </div>
+                        <h3 class="project-title">Data Analysis Tool</h3>
+                        <p class="project-desc">Alat analisis data sederhana menggunakan Python untuk eksplorasi dataset CSV.</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" data-delay="200">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/220?random=12" alt="Project 3">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="ptag">JavaScript</span><span class="ptag">API</span>
+                        </div>
+                        <h3 class="project-title">Weather App</h3>
+                        <p class="project-desc">Aplikasi cuaca sederhana yang mengambil data real-time dari public API.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========== GALLERY ========== -->
+        <section id="galeri">
+            <div class="section-label reveal">04 / Galeri</div>
+            <h2 class="section-title reveal">Momen & <span class="accent">Aktivitas</span></h2>
+
+            <!-- Filter buttons -->
+            <div class="gallery-filters reveal">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="kampus">Kampus</button>
+                <button class="filter-btn" data-filter="project">Proyek</button>
+                <button class="filter-btn" data-filter="hobby">Hobby</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal" data-category="kampus">
+                    <img src="https://picsum.photos/400/300?random=1" alt="Aktivitas Kampus 1">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Kampus</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="project">
+                    <img src="https://picsum.photos/400/300?random=2" alt="Foto Proyek">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Proyek</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="hobby">
+                    <img src="https://picsum.photos/400/300?random=3" alt="Hobby">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Hobby</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="kampus">
+                    <img src="https://picsum.photos/400/300?random=4" alt="Aktivitas Kampus 2">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Kampus</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="project">
+                    <img src="https://picsum.photos/400/300?random=5" alt="Proyek 2">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Proyek</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="hobby">
+                    <img src="https://picsum.photos/400/300?random=6" alt="Hobby 2">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Hobby</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== LIGHTBOX ========== -->
+        <div id="lightbox">
+            <div class="lightbox-overlay"></div>
+            <div class="lightbox-content">
+                <button id="lightbox-close"><i class="fas fa-times"></i></button>
+                <button id="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+                <img id="lightbox-img" src="" alt="">
+                <button id="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact">
+            <div class="section-label reveal">05 / Kontak</div>
+            <h2 class="section-title reveal">Mari <span class="accent">Terhubung</span></h2>
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <p>Punya pertanyaan, proyek kolaborasi, atau hanya ingin menyapa? Kirimkan pesan dan saya akan membalas secepatnya.</p>
+                    <div class="contact-links">
+                        <a href="mailto:mufti@example.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>mufti@example.com</span>
+                        </a>
+                        <a href="https://github.com/MuftiFaris" target="_blank" class="contact-link">
+                            <i class="fab fa-github"></i>
+                            <span>github.com/MuftiFaris</span>
+                        </a>
+                        <a href="https://linkedin.com/in/mufti-faris" target="_blank" class="contact-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>linkedin.com/in/mufti-faris</span>
+                        </a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form reveal" novalidate>
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" placeholder="Nama lengkap Anda" autocomplete="off">
+                        <span class="form-error" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="email@contoh.com" autocomplete="off">
+                        <span class="form-error" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tulis pesan Anda..."></textarea>
+                        <span class="form-error" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                        <span class="btn-text">Kirim Pesan</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <div id="form-success" class="form-success" style="display:none;">
+                        <i class="fas fa-check-circle"></i> Pesan berhasil dikirim! Terima kasih.
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-inner">
+            <p class="footer-name">Mufti Faris Murtadho</p>
+            <p class="footer-nim">NIM: L0124133 · Informatika 2024 · UNS</p>
+            <p class="footer-copy">&copy; 2024 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
