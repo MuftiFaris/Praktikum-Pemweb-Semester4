@@ -114,10 +114,6 @@ $(document).ready(function () {
                 var $el   = $(this);
                 setTimeout(function () {
                     $el.addClass('visible');
-                    // Trigger skill bar animation when skills section is visible
-                    if ($el.hasClass('skill-card') || $el.closest('#skills').length) {
-                        animateSkillBars();
-                    }
                     // Trigger counter animation when about stats are visible
                     if ($el.hasClass('about-stats')) {
                         animateCounters();
@@ -132,34 +128,7 @@ $(document).ready(function () {
 
 
     /* =========================================
-       7. SKILL BARS — Animated progress bars
-       - Mengisi lebar skill-fill saat terlihat
-       ========================================= */
-    var skillsAnimated = false;
-
-    function animateSkillBars() {
-        if (skillsAnimated) return;
-        skillsAnimated = true;
-        $('.skill-fill').each(function () {
-            var targetWidth = $(this).data('width') + '%';
-            $(this).css('width', targetWidth);
-        });
-    }
-
-    // Check if skills section already in view on load
-    $(window).on('scroll.skills', function () {
-        if (!skillsAnimated) {
-            var sectionTop  = $('#skills').offset().top;
-            var windowBottom = $(window).scrollTop() + $(window).height();
-            if (windowBottom > sectionTop + 100) {
-                animateSkillBars();
-            }
-        }
-    });
-
-
-    /* =========================================
-       8. COUNTER ANIMATION — Stat numbers
+       7. COUNTER ANIMATION — Stat numbers
        - Angka dari 0 ke target secara animatif
        ========================================= */
     var countersAnimated = false;
@@ -197,33 +166,7 @@ $(document).ready(function () {
 
 
     /* =========================================
-       9. GALLERY FILTER — Filter kategori
-       - Tampilkan/sembunyikan item berdasarkan kategori
-       ========================================= */
-    $('.filter-btn').on('click', function () {
-        var filter = $(this).data('filter');
-
-        // Update button state
-        $('.filter-btn').removeClass('active');
-        $(this).addClass('active');
-
-        // Filter items with animation
-        if (filter === 'all') {
-            $('.gallery-item').fadeIn(350);
-        } else {
-            $('.gallery-item').each(function () {
-                if ($(this).data('category') === filter) {
-                    $(this).fadeIn(350);
-                } else {
-                    $(this).fadeOut(200);
-                }
-            });
-        }
-    });
-
-
-    /* =========================================
-       10. LIGHTBOX — Klik gambar galeri
+       8. LIGHTBOX — Klik gambar galeri
        - Tampilkan gambar dalam overlay fullscreen
        - Navigasi prev / next antar gambar
        ========================================= */
