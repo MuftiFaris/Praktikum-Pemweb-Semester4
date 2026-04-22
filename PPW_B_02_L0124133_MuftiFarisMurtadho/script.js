@@ -18,8 +18,6 @@ $(document).ready(function () {
 
     /* =========================================
        2. NAVBAR — Scrolled state & Active link
-       - Tambahkan class .scrolled saat scroll > 50px
-       - Highlight nav link sesuai section aktif
        ========================================= */
     $(window).on('scroll.navbar', function () {
         var scrollY = $(this).scrollTop();
@@ -47,7 +45,6 @@ $(document).ready(function () {
 
     /* =========================================
        3. SMOOTH SCROLLING — Navigasi
-       - Semua link internal menggunakan animasi smooth
        ========================================= */
     $(document).on('click', 'a[href^="#"]', function (e) {
         var target = $($(this).attr('href'));
@@ -74,7 +71,6 @@ $(document).ready(function () {
 
     /* =========================================
        5. DARK / LIGHT MODE TOGGLE
-       - Ganti atribut data-theme pada <html>
        - Simpan preferensi di localStorage
        ========================================= */
     // Load saved theme
@@ -102,7 +98,6 @@ $(document).ready(function () {
     /* =========================================
        6. SCROLL REVEAL — Animasi saat scroll
        - Elemen dengan class .reveal menjadi visible
-       - Support custom delay via data-delay
        ========================================= */
     function revealOnScroll() {
         var windowBottom = $(window).scrollTop() + $(window).height();
@@ -168,7 +163,6 @@ $(document).ready(function () {
     /* =========================================
        8. LIGHTBOX — Klik gambar galeri
        - Tampilkan gambar dalam overlay fullscreen
-       - Navigasi prev / next antar gambar
        ========================================= */
     var lightboxImages = [];
     var currentIndex   = 0;
@@ -228,7 +222,6 @@ $(document).ready(function () {
     /* =========================================
        11. CONTACT FORM — Validasi jQuery
        - Validasi field sebelum submit
-       - Tampilkan pesan sukses
        ========================================= */
     $('#contact-form').on('submit', function (e) {
         e.preventDefault();
@@ -301,7 +294,6 @@ $(document).ready(function () {
 
     /* =========================================
        12. SCROLL TO TOP BUTTON
-       - Tampil saat scroll > 400px
        - Klik untuk kembali ke atas
        ========================================= */
     $(window).on('scroll.scrolltop', function () {
@@ -359,7 +351,6 @@ $(document).ready(function () {
 
     /* =========================================
        14. PROJECT CARD — Hover micro-animation
-       - Tambahan tilt effect saat mouse move di atas card
        ========================================= */
     $('.project-card').on('mousemove', function (e) {
         var $card  = $(this);
